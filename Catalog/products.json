@@ -1,0 +1,150 @@
+[
+  {
+    "id": "nike-elite-pro",
+    "name": "Nike Varsity Elite",
+    "subtitle": "Printed Backpack (32L)",
+    "category": "Accessories",
+    "priceCents": 8500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b281db5f-e767-4e5b-a45a-ecd7738c3899/NK+VARSITY+ELITE+BKPK+AOP+HO26.png",
+    "badge": "Sold Out"
+  },
+  {
+    "id": "nike-heritage-olive",
+    "name": "Nike Heritage",
+    "subtitle": "Eugene 2.0 Backpack (20L)",
+    "category": "Accessories",
+    "priceCents": 4097,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/013ff3b7-64fe-4496-a590-b45d45c6f00a/NK+HERTGE+EUGENE+WNTRD+BPK+2.0.png",
+    "badge": "Sold Out"
+  },
+  {
+    "id": "jordan-air-backpack",
+    "name": "Jordan Air",
+    "subtitle": "Backpack (22.6L)",
+    "category": "Accessories",
+    "priceCents": 5500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/23baf858-674d-48a8-9f66-fb4ccf2dd1be/AIR+BACKPACK.png",
+    "badge": "Sold Out"
+  },
+  {
+    "id": "nike-heritage-bag",
+    "name": "Nike Heritage",
+    "subtitle": "Crossbody Bag (4L)",
+    "category": "Accessories",
+    "priceCents": 3000,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/09811e1f-886f-49ea-be25-13cad4923e2a/NK+HERITAGE+CROSSBODY+2.0.png",
+    "badge": "Sold Out"
+  },
+  {
+    "id": "jordan-essentials-red",
+    "name": "Jordan Brooklyn",
+    "subtitle": "Men’s Fleece Pullover Hoodie",
+    "category": "Hoodies & Pullovers",
+    "priceCents": 6000,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/7d823db8-325e-4c92-8daf-e7bf584b8bba/M+J+BRK+ST+PO+HD+BB.png"
+  },
+  {
+    "id": "jordan-essentials-crew",
+    "name": "Jordan Flight Fleece",
+    "subtitle": "Men’s Crew-Neck Sweatshirt",
+    "category": "Tops & T-Shirts",
+    "priceCents": 6000,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/f84e8d06-1cd0-4470-8eb4-a19b2508717d/M+J+FLT+FLC+CREW+LB.png"
+  },
+  {
+    "id": "jordan-essentials-black",
+    "name": "Jordan Brooklyn",
+    "subtitle": "Men’s Pullover Hoodie",
+    "category": "Hoodies & Pullovers",
+    "priceCents": 7500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a73aba66-d058-4250-9a07-c0c7fe7ec2f6/M+J+BRK+ST+PO+HD+BB.png"
+  },
+  {
+    "id": "jordan-essentials-pants",
+    "name": "Jordan Essentials",
+    "subtitle": "Men’s Woven Pants",
+    "category": "Pants",
+    "priceCents": 7000,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_126ab356-44d8-4a06-89b4-fcdcc8df0245,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/409d314e-d3c0-4f85-aa8d-0ba0aa96f91d/M+J+BRK+WVN+PANT.png"
+  },
+  {
+    "id": "nike-therma",
+    "name": "Nike Therma",
+    "subtitle": "Men’s Pullover Training Hoodie",
+    "category": "Hoodies & Pullovers",
+    "priceCents": 3397,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/5d0316e2-55c8-45fe-a164-c1c59575679b/M+NK+TF+HD+PO.png",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nike-club-fleece",
+    "name": "Nike Sportswear Club Fleece",
+    "subtitle": "Men’s Pants",
+    "category": "Pants",
+    "priceCents": 3397,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/de2b63f2-fd0e-42c1-93f2-7c5b3525ae4c/M+NSW+CLUB+JGGR+BB.png",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nike-sportswear-club",
+    "name": "Nike Club",
+    "subtitle": "Men’s Fleece Pullover Hoodie",
+    "category": "Hoodies & Pullovers",
+    "priceCents": 5500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9136de5c-83e7-4e7e-bb0e-91eca2934dbf/M+NK+CLUB+BB+PO+HOODIE.png",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nike-miler",
+    "name": "Nike Dri-FIT Miler",
+    "subtitle": "Men’s Running Tank",
+    "category": "Tops & T-Shirts",
+    "priceCents": 3500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a9f3481f-418a-4837-81c0-771e39de1333/M+NK+DF+MILER+TANK+TOP.png",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nike-flex",
+    "name": "Nike Flex Experience Run 12",
+    "subtitle": "Women’s Road Running Shoes",
+    "category": "Shoes",
+    "priceCents": 6500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/866d89f5-106a-4c97-90e3-438149c3500a/W+FLEX+EXPERIENCE+RN+12.png",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nike-downshifter",
+    "name": "Nike Downshifter 13",
+    "subtitle": "Men’s Road Running Shoes (Extra Wide)",
+    "category": "Shoes",
+    "priceCents": 5497,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/bbadd922-52f3-4bbd-bfb2-8e9bca52c955/NIKE+DOWNSHIFTER+13+WIDE.png",
+    "badge": "Unavailable"
+  },
+  {
+    "id": "nike-legend",
+    "name": "Nike Legend Essential 3",
+    "subtitle": "Men’s Training Shoes",
+    "category": "Shoes",
+    "priceCents": 6000,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/e23e8fcd-c5f3-4279-93d5-a9a719ff5514/M+NIKE+LEGEND+ESSENTIAL+3+NN.png",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "nike-bella",
+    "name": "Nike Bella 7",
+    "subtitle": "Women’s Training Shoes",
+    "category": "Shoes",
+    "priceCents": 8500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/b155c110-53ab-4dc5-8242-ff590aa3d9fe/W+NIKE+AIR+ZOOM+BELLA+7.png",
+    "badge": "Unavailable"
+  },
+  {
+    "id": "nike-af1-black",
+    "name": "Nike Air Force 1 '07",
+    "subtitle": "Men’s Shoes",
+    "category": "Shoes",
+    "priceCents": 11500,
+    "imageURL": "https://static.nike.com/a/images/t_web_pw_592_v2/f_auto/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5daa00d9-afae-4125-a95c-fc71923b81c3/AIR+FORCE+1+%2707.png"
+  }
+]
