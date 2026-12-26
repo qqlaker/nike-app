@@ -16,12 +16,10 @@
 		8CBA996923647EDC60867BF6 /* ProductImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBE9824002FB34FD6924819F /* ProductImage.swift */; };
 		B07629CC2B395250626F6D1D /* RegistrationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB5E004C38ECE5188E7F3662 /* RegistrationView.swift */; };
 		B1319E23DE88A514A64E6630 /* OnboardingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812B326E2F1AA4CDAF4A1DA7 /* OnboardingViews.swift */; };
-		B3881EFE2EEAF7DA84411426 /* products.json in Resources */ = {isa = PBXBuildFile; fileRef = 1B3CF1C8F4FA06C613AB98DC /* products.json */; };
 		B40CE76F1933762691DC535C /* CatalogStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2048BB47A9295F73F2A8683 /* CatalogStore.swift */; };
 		B55D400BAACB4E4855186069 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 5B6A3970168D058989444C1D /* PrivacyInfo.xcprivacy */; };
 		BA5699B92894CCDD9B5BD205 /* StoreTabs.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0945EC77E8D8DD63CE34915 /* StoreTabs.swift */; };
 		BEF2B09FF5ADAD1B2CF4D989 /* CatalogClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57E4E62CE252B57DC8D9690 /* CatalogClient.swift */; };
-		C1A0FEED00000000000000B1 /* FeedProduct.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A0FEED00000000000000F1 /* FeedProduct.swift */; };
 		C2DA7DD54A9CFD41D192174B /* ProductDetail.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1506F75DE9986AAD70E9ECF9 /* ProductDetail.swift */; };
 		C42BC1810910B92680305366 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 701BA84CD1F3796893D47B0F /* LaunchScreen.storyboard */; };
 		DA7AAEA5033D2C8212D1B901 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9B7FCC27E70FF7BE2E8BBD3C /* Assets.xcassets */; };
@@ -30,7 +28,6 @@
 /* Begin PBXFileReference section */
 		01E680AB66EA54BEE886B003 /* NikeCatalogApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NikeCatalogApp.swift; sourceTree = "<group>"; };
 		1506F75DE9986AAD70E9ECF9 /* ProductDetail.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ProductDetail.swift; sourceTree = "<group>"; };
-		1B3CF1C8F4FA06C613AB98DC /* products.json */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json; path = products.json; sourceTree = "<group>"; };
 		5B6A3970168D058989444C1D /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		69D29791200A18ADB8C579AE /* ShopView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShopView.swift; sourceTree = "<group>"; };
 		701BA84CD1F3796893D47B0F /* LaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
@@ -41,7 +38,6 @@
 		9B7FCC27E70FF7BE2E8BBD3C /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A00B09714D203A876636ED47 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A57E4E62CE252B57DC8D9690 /* CatalogClient.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogClient.swift; sourceTree = "<group>"; };
-		C1A0FEED00000000000000F1 /* FeedProduct.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FeedProduct.swift; sourceTree = "<group>"; };
 		AB5E004C38ECE5188E7F3662 /* RegistrationView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RegistrationView.swift; sourceTree = "<group>"; };
 		BF3CE35C3ECC6F1B8123D1CE /* NikeCatalog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NikeCatalog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		C2048BB47A9295F73F2A8683 /* CatalogStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CatalogStore.swift; sourceTree = "<group>"; };
@@ -66,7 +62,6 @@
 			children = (
 				9879553D6BA945F543F221A2 /* Catalog.swift */,
 				A57E4E62CE252B57DC8D9690 /* CatalogClient.swift */,
-				C1A0FEED00000000000000F1 /* FeedProduct.swift */,
 			);
 			name = Core;
 			path = Core;
@@ -78,17 +73,7 @@
 				ADDB348DDFD46B930A92C88D /* Products */,
 				DF202D74D23C24FDBABC839B /* Frameworks */,
 				92130BD43910B7BDF64203D0 /* App */,
-				1DF43BBEEFC10549E6FAA7F2 /* Catalog */,
 			);
-			sourceTree = "<group>";
-		};
-		1DF43BBEEFC10549E6FAA7F2 /* Catalog */ = {
-			isa = PBXGroup;
-			children = (
-				1B3CF1C8F4FA06C613AB98DC /* products.json */,
-			);
-			name = Catalog;
-			path = Catalog;
 			sourceTree = "<group>";
 		};
 		92130BD43910B7BDF64203D0 /* App */ = {
@@ -209,7 +194,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				DA7AAEA5033D2C8212D1B901 /* Assets.xcassets in Resources */,
-				B3881EFE2EEAF7DA84411426 /* products.json in Resources */,
 				C42BC1810910B92680305366 /* LaunchScreen.storyboard in Resources */,
 				B55D400BAACB4E4855186069 /* PrivacyInfo.xcprivacy in Resources */,
 			);
@@ -226,7 +210,6 @@
 				348BED685AF8BD2D061AC189 /* NikeCatalogApp.swift in Sources */,
 				71482788FEEA1879B0C8F103 /* Catalog.swift in Sources */,
 				BEF2B09FF5ADAD1B2CF4D989 /* CatalogClient.swift in Sources */,
-				C1A0FEED00000000000000B1 /* FeedProduct.swift in Sources */,
 				B1319E23DE88A514A64E6630 /* OnboardingViews.swift in Sources */,
 				B07629CC2B395250626F6D1D /* RegistrationView.swift in Sources */,
 				1EA4BC1E3B70608652D12006 /* WelcomeView.swift in Sources */,

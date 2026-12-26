@@ -59,13 +59,6 @@
             ReferencedContainer = "container:NikeCatalog.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
-      <EnvironmentVariables>
-         <EnvironmentVariable
-            key = "CATALOG_URL"
-            value = "https://raw.githubusercontent.com/yashraj-shitole/NIKE_ProductsAPI/a6a928b3d9ef42fdfb9243b2ebd730b8d6d5b9bb/allproducts.json"
-            isEnabled = "NO">
-         </EnvironmentVariable>
-      </EnvironmentVariables>
    </LaunchAction>
    <ProfileAction
       buildConfiguration = "Release"

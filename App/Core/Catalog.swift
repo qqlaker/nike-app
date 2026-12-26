@@ -1,6 +1,6 @@
 import Foundation
 
-/// Один товар. Названия полей совпадают с Catalog/products.json.
+/// Один товар. Названия полей совпадают с products.json.
 struct Product: Decodable, Identifiable, Hashable {
     let id: String
     let name: String
